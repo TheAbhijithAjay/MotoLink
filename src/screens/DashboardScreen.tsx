@@ -7,6 +7,7 @@ import { DashboardHeader } from '../components/dashboard/DashboardHeader';
 import { FeatureScreen } from '../components/dashboard/FeatureScreen';
 import { SettingsScreen } from '../components/dashboard/SettingsScreen';
 import { useDashboardState } from '../hooks/useDashboardState';
+import { useDiPlayConnection } from '../hooks/useDiPlayConnection';
 import { useGps } from '../hooks/useGps';
 import { useMusicTransport } from '../hooks/useMusicTransport';
 import { colors } from '../theme/colors';
@@ -14,6 +15,7 @@ import { DashboardTab, SpeedUnit } from '../types/dashboard';
 
 export function DashboardScreen() {
   const state = useDashboardState();
+  useDiPlayConnection();
   const gps = useGps();
   const musicTransport = useMusicTransport();
   const insets = useSafeAreaInsets();

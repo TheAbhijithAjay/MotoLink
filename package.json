@@ -2,6 +2,12 @@
   "name": "MotoLink",
   "version": "0.0.1",
   "private": true,
+  "codegenConfig": {
+    "name": "MotoLinkMapSpec",
+    "type": "components",
+    "jsSrcsDir": "src/native",
+    "android": { "javaPackageName": "com.motolink.diplay" }
+  },
   "scripts": {
     "android": "react-native run-android",
     "ios": "react-native run-ios",

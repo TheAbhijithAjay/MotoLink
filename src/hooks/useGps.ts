@@ -22,7 +22,7 @@ export function useGps(): GpsState {
         const started = await startGpsUpdates();
         console.debug('[MotoLinkGps] Start updates result', { started });
       } else setState(current => {
-        const next = { ...current, status: permission, speedAvailable: false, speedMps: null };
+        const next: GpsState = { ...current, status: permission, speedAvailable: false, speedMps: null };
         console.debug('[MotoLinkGps] React state transition from permission result', { previous: current, next });
         return next;
       });
